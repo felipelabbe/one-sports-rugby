@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "One Sports Rugby",
+    "subtitle": "La oportunidad que nadie ha visto todavía",
+    "client": "One Sports",
+    "date": "2025"
+  },
+  "context": [
+    {
+      "number": "01",
+      "stat": "2°",
+      "label": "clasificación consecutiva al Mundial",
+      "detail": "Chile clasificó al Mundial de Australia 2027, confirmando que el rugby nacional es una fuerza en ascenso."
+    },
+    {
+      "number": "02",
+      "stat": "Finalista",
+      "label": "Selknam en el SRA",
+      "detail": "Selknam fue finalista del Super Rugby Américas, el torneo de franquicias más importante del continente."
+    },
+    {
+      "number": "03",
+      "stat": "3",
+      "label": "chilenos en la MLR (EE.UU.)",
+      "detail": "Tres jugadores chilenos compiten actualmente en la Major League Rugby, la liga profesional de Estados Unidos."
+    },
+    {
+      "number": "04",
+      "stat": "2°",
+      "label": "deporte en proyección",
+      "detail": "La federación y World Rugby trabajan activamente para posicionar el rugby como el segundo deporte de Chile."
+    }
+  ],
+  "profile": {
+    "nem": "5.7+",
+    "age": "15–19",
+    "location": "Chile",
+    "schools": "Privados / Bilingües",
+    "socioeconomic": "Alto"
+  },
+  "worldcup_schools": [
+    "The Grange School",
+    "Craighouse",
+    "Redland School",
+    "Saint John's School",
+    "Colegio Tabancura",
+    "Verbo Divino",
+    "Alianza Francesa",
+    "Saint Peter's School",
+    "Colegio Inglés Católico",
+    "Colegio Ntra. Sra. del Loreto"
+  ],
+  "stat_87": {
+    "number": 87,
+    "suffix": "%",
+    "label": "de los mundialistas chilenos estudió en colegio privado"
+  },
+  "usa_rugby": {
+    "divisions": [
+      {
+        "name": "D1A",
+        "org": "CRAA",
+        "description": "División de élite universitaria. Competencia nacional de alto nivel con becas atléticas significativas.",
+        "scholarships": "Completas o parciales"
+      },
+      {
+        "name": "D1AA",
+        "org": "ACR",
+        "description": "Nivel competitivo alto, acceso a buenas universidades y becas deportivas.",
+        "scholarships": "Parciales"
+      },
+      {
+        "name": "D2",
+        "org": "ACR / NIRA",
+        "description": "Más de 300 programas. Excelente para perfiles con NEM alto y nivel de juego sólido.",
+        "scholarships": "Parciales / Académicas"
+      }
+    ],
+    "season": [
+      { "name": "Summer", "events": [] },
+      { "name": "Fall", "events": ["7s Championships", "All Star Championships"] },
+      { "name": "Winter", "events": [] },
+      { "name": "Spring", "events": ["XVs: Regionales y Nacionales"] }
+    ]
+  },
+  "advantages": [
+    {
+      "icon": "🎓",
+      "title": "Bilingüismo natural",
+      "body": "El rugbista chileno viene de colegios bilingües. No necesita preparación adicional de inglés."
+    },
+    {
+      "icon": "📋",
+      "title": "Perfil académico sólido",
+      "body": "NEM 5.7+ es el estándar. Las universidades americanas buscan exactamente este equilibrio."
+    },
+    {
+      "icon": "🏉",
+      "title": "Nivel deportivo real",
+      "body": "Competición escolar consolidada, selección nacional mundialista. No es un deporte incipiente."
+    },
+    {
+      "icon": "🌎",
+      "title": "Conocen el sistema americano",
+      "body": "Familias con acceso a información, redes internacionales y apertura a estudiar en EE.UU."
+    },
+    {
+      "icon": "⚽",
+      "title": "Lo que fútbol no tiene",
+      "body": "El cadete de fútbol con buenas notas y buen inglés es casi inexistente. En rugby es el estándar."
+    },
+    {
+      "icon": "🚀",
+      "title": "Mercado sin explotar",
+      "body": "Ninguna agencia chilena se enfoca hoy en becas de rugby universitario en EE.UU."
+    }
+  ],
+  "quote": {
+    "text": "El que no puede acomodar su vida no va a poder seguir este proyecto. Es profesionalizar el amateurismo. Hay que ir preparando un plan porque el amateur pasa a ser profesional.",
+    "author": "Pablo Lemoine",
+    "role": "Head Coach Los Cóndores — Selección Chilena de Rugby"
+  },
+  "cta": {
+    "headline": "El jugador ideal ya existe.",
+    "subline": "Solo falta quien lo lleve.",
+    "action": "One Sports Rugby"
+  }
+}

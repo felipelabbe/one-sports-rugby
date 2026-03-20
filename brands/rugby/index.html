@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Sports Rugby — Becas Deportivas en EE.UU.</title>
+  <meta name="description" content="La oportunidad que nadie ha visto todavía: rugby universitario en Estados Unidos para jóvenes chilenos." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../../shared/css/base.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+
+  <!-- Progress bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Nav dots -->
+  <nav id="nav-dots" aria-label="Navegación de secciones"></nav>
+
+  <!-- Site nav -->
+  <header class="site-nav">
+    <div class="nav-logo">ONE SPORTS <span>RUGBY</span></div>
+    <a class="nav-back" href="../../index.html">← Inicio</a>
+  </header>
+
+  <!-- ============================================================
+       SECTION 1 — HERO
+       ============================================================ -->
+  <section id="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow"></div>
+      <div class="hero__glow-2"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">One Sports · Propuesta Estratégica 2025</p>
+        <h1 class="hero__title">
+          La oportunidad<br>
+          <em>que nadie</em><br>
+          ha visto.
+        </h1>
+        <p class="hero__subtitle">
+          Chile tiene los mejores candidatos para becas universitarias de rugby en EE.UU. 
+          Bilingües, con buenas notas y nivel deportivo real. 
+          Solo falta quien los lleve.
+        </p>
+        <div class="hero__badge">
+          🏉 &nbsp; One Sports Rugby — Nueva División
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__ball-wrap">
+          <div class="hero__ring"></div>
+          <div class="hero__ring-2"></div>
+          <!-- SVG Rugby Ball -->
+          <svg class="rugby-ball" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="ballGrad" cx="35%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#1a3a5c"/>
+                <stop offset="60%" stop-color="#0a1e3a"/>
+                <stop offset="100%" stop-color="#040d1c"/>
+              </radialGradient>
+              <radialGradient id="ballShine" cx="30%" cy="25%" r="40%">
+                <stop offset="0%" stop-color="rgba(0,212,255,0.12)"/>
+                <stop offset="100%" stop-color="transparent"/>
+              </radialGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="3" result="blur"/>
+                <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+              </filter>
+            </defs>
+            <!-- Ball body -->
+            <ellipse cx="100" cy="100" rx="68" ry="52" fill="url(#ballGrad)" stroke="rgba(0,212,255,0.3)" stroke-width="1.5"/>
+            <!-- Shine -->
+            <ellipse cx="100" cy="100" rx="68" ry="52" fill="url(#ballShine)"/>
+            <!-- Laces area -->
+            <line x1="100" y1="58" x2="100" y2="142" stroke="rgba(0,212,255,0.5)" stroke-width="1.5"/>
+            <!-- Laces -->
+            <line x1="87" y1="78" x2="113" y2="78" stroke="rgba(0,212,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="87" y1="90" x2="113" y2="90" stroke="rgba(0,212,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="87" y1="102" x2="113" y2="102" stroke="rgba(0,212,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="87" y1="114" x2="113" y2="114" stroke="rgba(0,212,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+            <!-- Lace connectors -->
+            <line x1="93" y1="78" x2="93" y2="114" stroke="rgba(0,212,255,0.35)" stroke-width="1" stroke-linecap="round"/>
+            <line x1="107" y1="78" x2="107" y2="114" stroke="rgba(0,212,255,0.35)" stroke-width="1" stroke-linecap="round"/>
+            <!-- Seams -->
+            <path d="M 32 100 Q 100 60 168 100" stroke="rgba(0,212,255,0.2)" stroke-width="1" fill="none"/>
+            <path d="M 32 100 Q 100 140 168 100" stroke="rgba(0,212,255,0.2)" stroke-width="1" fill="none"/>
+            <!-- Edge glow dots -->
+            <circle cx="32" cy="100" r="3" fill="rgba(0,212,255,0.6)" filter="url(#glow)"/>
+            <circle cx="168" cy="100" r="3" fill="rgba(0,212,255,0.6)" filter="url(#glow)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 2 — CONTEXTO
+       ============================================================ -->
+  <section id="contexto" class="section">
+    <div class="section__inner">
+      <div class="contexto__header fade-up">
+        <p class="label">01 — El momento</p>
+        <h2 class="display-lg">El rugby chileno<br>está en su mejor momento.</h2>
+        <div class="divider"></div>
+        <p class="body-lg text-muted" style="max-width:560px">
+          No es una promesa a futuro. Es una realidad presente que se puede aprovechar hoy, 
+          antes de que otros lo vean.
+        </p>
+      </div>
+
+      <div class="contexto__grid">
+
+        <div class="contexto__card fade-up" data-num="01">
+          <div class="contexto__label">Selección nacional</div>
+          <div class="contexto__stat">2°</div>
+          <div class="contexto__label">clasificación consecutiva al Mundial</div>
+          <p class="contexto__detail">
+            Chile clasificó al Mundial de Australia 2027. No fue casualidad: es la segunda 
+            vez consecutiva que Los Cóndores están en la Copa del Mundo.
+          </p>
+        </div>
+
+        <div class="contexto__card fade-up" data-num="02">
+          <div class="contexto__label">Franquicias sudamericanas</div>
+          <div class="contexto__stat">Finalista</div>
+          <div class="contexto__label">Selknam en el SRA 2024</div>
+          <p class="contexto__detail">
+            Selknam fue finalista del Super Rugby Américas. El mejor torneo de franquicias 
+            del continente tiene a Chile compitiendo al más alto nivel.
+          </p>
+        </div>
+
+        <div class="contexto__card fade-up" data-num="03">
+          <div class="contexto__label">Presencia en EE.UU.</div>
+          <div class="contexto__stat">3</div>
+          <div class="contexto__label">chilenos en la MLR (Major League Rugby)</div>
+          <p class="contexto__detail">
+            Tres jugadores chilenos compiten hoy en la liga profesional de rugby de 
+            Estados Unidos. El camino ya está trazado.
+          </p>
+        </div>
+
+        <div class="contexto__card fade-up" data-num="04">
+          <div class="contexto__label">Proyección institucional</div>
+          <div class="contexto__stat">Meta</div>
+          <div class="contexto__label">2° deporte de Chile</div>
+          <p class="contexto__detail">
+            World Rugby y la federación chilena trabajan activamente para que el rugby 
+            sea el segundo deporte del país. La estructura escolar ya existe.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3 — EL 87%
+       ============================================================ -->
+  <section id="stat-87" class="section">
+    <div class="stat87__bg-number">87%</div>
+    <div class="section__inner">
+      <div class="stat87__content">
+        <p class="label">02 — El perfil</p>
+        <div class="stat87__number-display">0%</div>
+        <p class="stat87__label-big">
+          de los mundialistas chilenos<br>estudió en un colegio privado
+        </p>
+
+        <div class="schools-marquee">
+          <div class="schools-track">
+            <!-- duplicated for seamless loop -->
+            <span class="school-chip">The Grange School</span>
+            <span class="school-chip">Craighouse</span>
+            <span class="school-chip">Redland School</span>
+            <span class="school-chip">Saint John's School</span>
+            <span class="school-chip">Colegio Tabancura</span>
+            <span class="school-chip">Verbo Divino</span>
+            <span class="school-chip">Alianza Francesa</span>
+            <span class="school-chip">Saint Peter's School</span>
+            <span class="school-chip">Colegio Inglés Católico La Serena</span>
+            <span class="school-chip">Colegio Ntra. Sra. del Loreto</span>
+            <!-- duplicate -->
+            <span class="school-chip">The Grange School</span>
+            <span class="school-chip">Craighouse</span>
+            <span class="school-chip">Redland School</span>
+            <span class="school-chip">Saint John's School</span>
+            <span class="school-chip">Colegio Tabancura</span>
+            <span class="school-chip">Verbo Divino</span>
+            <span class="school-chip">Alianza Francesa</span>
+            <span class="school-chip">Saint Peter's School</span>
+            <span class="school-chip">Colegio Inglés Católico La Serena</span>
+            <span class="school-chip">Colegio Ntra. Sra. del Loreto</span>
+          </div>
+        </div>
+
+        <p class="body-lg text-muted mt-6" style="max-width:620px; text-align:center">
+          Este dato no es un detalle menor. Define exactamente el tipo de deportista que 
+          busca una beca universitaria en EE.UU.: bilingüe, con buen NEM, familia con 
+          recursos y apertura internacional.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4 — QUOTE
+       ============================================================ -->
+  <section id="quote-section" class="section">
+    <div class="section__inner">
+      <p class="label fade-up">03 — La voz del deporte</p>
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <p class="quote-text">
+          "El que no puede acomodar su vida no va a poder seguir este proyecto. 
+          Es profesionalizar el amateurismo en un principio. Hay que ir preparando un plan 
+          porque el amateur pasa a ser profesional y esa rotación es aún más difícil. 
+          Porque en ninguna parte de su carrera formativa estuvo ser profesional."
+        </p>
+        <div class="quote-author">
+          <strong>Pablo Lemoine</strong>
+          <span>Head Coach · Los Cóndores — Selección Chilena de Rugby</span>
+        </div>
+      </div>
+      <p class="body-lg text-muted mt-8 fade-up" style="max-width: 680px">
+        El propio técnico de la selección lo dice: falta estructura profesional. 
+        One Sports Rugby puede ser exactamente eso — el puente entre el talento 
+        amateur chileno y el sistema universitario americano.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5 — PERFIL IDEAL
+       ============================================================ -->
+  <section id="perfil" class="section">
+    <div class="section__inner">
+      <div class="perfil__split">
+
+        <div class="perfil__left">
+          <p class="label">04 — El cliente ideal</p>
+          <h2 class="display-lg">El perfil<br>que buscas<br><span class="text-accent">ya existe.</span></h2>
+          <div class="divider"></div>
+          <p class="body-lg text-muted">
+            En fútbol, el jugador con buenas notas, buen inglés y familia con 
+            disposición a estudiar en EE.UU. es casi un unicornio. 
+            En rugby, es el <strong style="color:var(--color-text)">estándar</strong>.
+          </p>
+          <div class="perfil__tags mt-6">
+            <span class="tag">🎓 Bilingüe natural</span>
+            <span class="tag">📚 NEM 5.7+</span>
+            <span class="tag tag--highlight">⚽ Lo que fútbol no tiene</span>
+            <span class="tag">🌎 Conoce EE.UU.</span>
+            <span class="tag">🏉 Nivel deportivo real</span>
+            <span class="tag tag--highlight">🚀 Mercado virgen</span>
+          </div>
+        </div>
+
+        <div class="perfil__right">
+          <div class="perfil__stat-row">
+            <div class="perfil__stat-icon">📋</div>
+            <div class="perfil__stat-body">
+              <strong>NEM 5.7 en adelante</strong>
+              <small>Rendimiento académico compatible con admisiones universitarias en EE.UU.</small>
+            </div>
+          </div>
+          <div class="perfil__stat-row">
+            <div class="perfil__stat-icon">🏫</div>
+            <div class="perfil__stat-body">
+              <strong>Colegio privado / bilingüe</strong>
+              <small>87% de la selección chilena viene de estos establecimientos. El inglés no es un obstáculo.</small>
+            </div>
+          </div>
+          <div class="perfil__stat-row">
+            <div class="perfil__stat-icon">📍</div>
+            <div class="perfil__stat-body">
+              <strong>15 a 19 años · Chile</strong>
+              <small>Rango etario ideal para planificación de beca universitaria con tiempo de preparación.</small>
+            </div>
+          </div>
+          <div class="perfil__stat-row">
+            <div class="perfil__stat-icon">💰</div>
+            <div class="perfil__stat-body">
+              <strong>Nivel socioeconómico alto</strong>
+              <small>Familia con capacidad de inversión, pero que valora la beca como acceso a mejor educación.</small>
+            </div>
+          </div>
+          <div class="perfil__stat-row">
+            <div class="perfil__stat-icon">🤝</div>
+            <div class="perfil__stat-body">
+              <strong>Sin necesidad de academia</strong>
+              <small>Ya tiene nivel. No requiere formación desde cero: viene de ligas escolares consolidadas.</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 6 — VENTAJAS vs FÚTBOL
+       ============================================================ -->
+  <section id="ventajas" class="section">
+    <div class="section__inner">
+      <div class="fade-up">
+        <p class="label">05 — Por qué rugby y no fútbol</p>
+        <h2 class="display-lg">La ventaja<br><span class="text-gold">competitiva</span></h2>
+        <div class="divider"></div>
+        <p class="body-lg text-muted" style="max-width:580px">
+          One Sports ya domina el proceso. Lo que falta es un segmento donde 
+          el cliente ideal sea abundante — y eso es el rugby.
+        </p>
+      </div>
+
+      <div class="ventajas__grid">
+        <div class="ventaja-card">
+          <span class="ventaja-card__icon">🎓</span>
+          <div class="ventaja-card__title">Bilingüismo natural</div>
+          <p class="ventaja-card__body">
+            El rugbista chileno viene de colegios bilingüe desde la infancia. 
+            No necesita TOEFL especial ni cursos de inglés previos.
+          </p>
+        </div>
+
+        <div class="ventaja-card">
+          <span class="ventaja-card__icon">📋</span>
+          <div class="ventaja-card__title">NEM sólido</div>
+          <p class="ventaja-card__body">
+            Las universidades americanas exigen equilibrio academics/sport. 
+            El rugbista chileno cumple ese perfil de forma natural.
+          </p>
+        </div>
+
+        <div class="ventaja-card">
+          <span class="ventaja-card__icon">🏉</span>
+          <div class="ventaja-card__title">Nivel deportivo real</div>
+          <p class="ventaja-card__body">
+            Ligas escolares consolidadas, selección mundialista, torneos 
+            sudamericanos. No es un deporte incipiente: tiene estructura.
+          </p>
+        </div>
+
+        <div class="ventaja-card">
+          <span class="ventaja-card__icon">🌎</span>
+          <div class="ventaja-card__title">Mentalidad internacional</div>
+          <p class="ventaja-card__body">
+            Familias con redes internacionales, viajes frecuentes y apertura 
+            real a que su hijo estudie en Estados Unidos.
+          </p>
+        </div>
+
+        <div class="ventaja-card" style="border-color: rgba(245,166,35,0.25);">
+          <span class="ventaja-card__icon">⚽</span>
+          <div class="ventaja-card__title" style="color:var(--color-gold)">Lo que fútbol no tiene</div>
+          <p class="ventaja-card__body">
+            El cadete de fútbol con buenas notas, buen inglés y disposición 
+            a estudiar afuera es casi inexistente. En rugby, es la norma.
+          </p>
+        </div>
+
+        <div class="ventaja-card" style="border-color: rgba(0,212,255,0.2);">
+          <span class="ventaja-card__icon">🚀</span>
+          <div class="ventaja-card__title" style="color:var(--color-accent)">Mercado virgen</div>
+          <p class="ventaja-card__body">
+            Ninguna agencia chilena se enfoca hoy en becas de rugby universitario 
+            en EE.UU. El que llega primero, gana.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 7 — USA RUGBY SYSTEM
+       ============================================================ -->
+  <section id="usa-system" class="section">
+    <div class="section__inner">
+
+      <div class="fade-up">
+        <p class="label">06 — El sistema americano</p>
+        <h2 class="display-lg">Cómo funciona<br>el rugby universitario<br><span class="text-accent">en EE.UU.</span></h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="usa__intro">
+        <div class="fade-left">
+          <p class="body-lg text-muted">
+            USA Rugby tiene un sistema universitario estructurado en tres divisiones, 
+            con dos organismos principales: <strong style="color:var(--color-text)">CRAA</strong> (College Rugby Association of America) 
+            y <strong style="color:var(--color-text)">ACR</strong> (American College Rugby). 
+            Más de 1.000 universidades participan activamente con programas de rugby.
+          </p>
+          <div class="divider mt-6"></div>
+          <p class="body-md text-muted mt-4">
+            Las becas van desde parciales hasta completas dependiendo de la división 
+            y el nivel del deportista. Un jugador chileno con el perfil correcto puede 
+            acceder a educación de primer nivel con financiamiento deportivo.
+          </p>
+        </div>
+
+        <div class="usa__divisions fade-right">
+          <div class="division-card">
+            <div class="division-card__badge">D1A</div>
+            <div class="division-card__info">
+              <strong>CRAA · Élite universitaria</strong>
+              <p>División de más alto nivel. Competencia nacional, máxima visibilidad y becas atléticas significativas para los mejores perfiles.</p>
+            </div>
+            <div class="division-card__scholarship">Completas</div>
+          </div>
+
+          <div class="division-card">
+            <div class="division-card__badge">D1AA</div>
+            <div class="division-card__info">
+              <strong>ACR · Alto nivel</strong>
+              <p>Acceso a muy buenas universidades con financiamiento parcial. Ideal para jugadores con fuerte perfil académico y deportivo.</p>
+            </div>
+            <div class="division-card__scholarship">Parciales</div>
+          </div>
+
+          <div class="division-card">
+            <div class="division-card__badge">D2</div>
+            <div class="division-card__info">
+              <strong>ACR / NIRA · Amplitud</strong>
+              <p>Más de 300 programas. La mayoría de los jugadores chilenos puede acceder aquí, combinando becas deportivas y académicas.</p>
+            </div>
+            <div class="division-card__scholarship">Deporte + Académicas</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Season Timeline -->
+      <div class="fade-up">
+        <p class="season-title">Calendario de competencia</p>
+        <div class="season-timeline">
+          <div class="season-col">
+            <div class="season-dot"></div>
+            <div class="season-name">Summer</div>
+            <div class="season-events">
+              <span class="season-event-chip" style="opacity:0.4; border-color:rgba(255,255,255,0.1); color:var(--color-dim)">Sin competencia</span>
+            </div>
+          </div>
+          <div class="season-col active">
+            <div class="season-dot"></div>
+            <div class="season-name">Fall</div>
+            <div class="season-events">
+              <span class="season-event-chip">All Star Championships</span>
+              <span class="season-event-chip">7s Championships</span>
+            </div>
+          </div>
+          <div class="season-col">
+            <div class="season-dot"></div>
+            <div class="season-name">Winter</div>
+            <div class="season-events">
+              <span class="season-event-chip" style="opacity:0.4; border-color:rgba(255,255,255,0.1); color:var(--color-dim)">Preparación</span>
+            </div>
+          </div>
+          <div class="season-col active">
+            <div class="season-dot"></div>
+            <div class="season-name">Spring</div>
+            <div class="season-events">
+              <span class="season-event-chip">XVs: Regionales</span>
+              <span class="season-event-chip">XVs: Nacionales</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 8 — KPIs
+       ============================================================ -->
+  <section id="kpis" class="section">
+    <div class="section__inner">
+      <div class="fade-up" style="text-align:center; margin-bottom:var(--sp-4)">
+        <p class="label" style="justify-content:center; display:flex">07 — Los números</p>
+        <h2 class="display-lg">El tamaño<br>de la oportunidad</h2>
+      </div>
+
+      <div class="kpis__grid">
+        <div class="kpi-block">
+          <div class="kpi-block__number" data-count="87" data-suffix="%">0%</div>
+          <div class="kpi-block__label">Mundialistas de colegios privados</div>
+        </div>
+        <div class="kpi-block">
+          <div class="kpi-block__number gold" data-count="1000" data-suffix="+">0</div>
+          <div class="kpi-block__label">Universidades USA con programa de rugby</div>
+        </div>
+        <div class="kpi-block">
+          <div class="kpi-block__number" data-count="260" data-suffix="+">0</div>
+          <div class="kpi-block__label">Colegios con rugby en Chile (2024)</div>
+        </div>
+        <div class="kpi-block">
+          <div class="kpi-block__number gold" data-count="3">0</div>
+          <div class="kpi-block__label">Chilenos en la Major League Rugby EE.UU.</div>
+        </div>
+      </div>
+
+      <div class="kpis__grid mt-8">
+        <div class="kpi-block">
+          <div class="kpi-block__number" data-count="28000" data-suffix="+">0</div>
+          <div class="kpi-block__label">Jugadores federados en Chile (2024)</div>
+        </div>
+        <div class="kpi-block">
+          <div class="kpi-block__number gold" data-count="2">0</div>
+          <div class="kpi-block__label">Mundiales consecutivos clasificados</div>
+        </div>
+        <div class="kpi-block">
+          <div class="kpi-block__number" data-count="0" data-suffix=" agencias">0 agencias</div>
+          <div class="kpi-block__label">Compitiendo hoy en becas de rugby</div>
+        </div>
+        <div class="kpi-block">
+          <div class="kpi-block__number gold" data-count="100" data-suffix="%">0%</div>
+          <div class="kpi-block__label">Perfil compatible con requerimientos USA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 9 — CRECIMIENTO CHART
+       ============================================================ -->
+  <section id="crecimiento" class="section">
+    <div class="section__inner">
+      <div class="fade-up">
+        <p class="label">08 — Tendencia</p>
+        <h2 class="display-lg">Crecimiento<br>sostenido</h2>
+        <div class="divider"></div>
+        <p class="body-lg text-muted" style="max-width:580px">
+          El rugby chileno ha crecido consistentemente en los últimos diez años. 
+          La masa crítica de jugadores con el perfil correcto para becas universitarias 
+          en EE.UU. ya está formada — y sigue creciendo.
+        </p>
+      </div>
+
+      <div class="chart-wrapper mt-8">
+        <canvas id="growth-chart" height="100"></canvas>
+      </div>
+
+      <p class="body-md text-muted mt-6" style="font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.05em">
+        * Datos de jugadores federados: Unión de Rugby de Chile. Colegios y becas: estimaciones basadas en fuentes públicas y registros sectoriales.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 10 — CIERRE
+       ============================================================ -->
+  <section id="cierre" class="section">
+    <div class="cierre__bg"></div>
+    <div class="cierre__content">
+      <p class="label" style="justify-content:center; display:flex; margin-bottom:var(--sp-8)">09 — La propuesta</p>
+      <h2 class="cierre__headline">
+        El jugador ideal<br>
+        <span class="line-2">ya existe.</span>
+      </h2>
+      <p class="cierre__subline">
+        Solo falta quien lo lleve.
+      </p>
+      <div class="cierre__brand">
+        🏉 &nbsp; One Sports Rugby
+      </div>
+      <p class="cierre__presented">
+        Propuesta presentada por &nbsp;<strong>Felipe Labbé</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
+  <!-- Core utilities -->
+  <script src="../../shared/js/core.js"></script>
+  <!-- Brand logic -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

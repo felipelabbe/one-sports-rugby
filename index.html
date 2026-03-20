@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Sports — Pitch Decks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shared/css/base.css" />
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: #04080f;
+    }
+
+    .landing-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,212,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,212,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+    .landing-glow {
+      position: fixed;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,212,255,0.06) 0%, transparent 70%);
+      top: -100px; right: -100px;
+      pointer-events: none;
+    }
+
+    .landing__inner {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .landing__logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(221,230,240,0.4);
+      margin-bottom: 3rem;
+    }
+    .landing__logo span { color: #00d4ff; }
+
+    .landing__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .landing__title em {
+      font-style: normal;
+      color: #00d4ff;
+    }
+
+    .landing__sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      color: rgba(221,230,240,0.5);
+      margin-bottom: 3rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .deck-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .deck-card {
+      display: block;
+      background: #0a1020;
+      border: 1px solid rgba(0,212,255,0.1);
+      border-radius: 16px;
+      padding: 2rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .deck-card:hover {
+      border-color: rgba(0,212,255,0.4);
+      transform: translateY(-6px);
+      box-shadow: 0 0 40px rgba(0,212,255,0.1);
+    }
+    .deck-card__tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #00d4ff;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .deck-card__tag::before {
+      content: '';
+      width: 20px; height: 1px;
+      background: #00d4ff;
+      display: inline-block;
+    }
+    .deck-card__icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .deck-card__title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.5rem;
+    }
+    .deck-card__desc {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.875rem;
+      color: rgba(221,230,240,0.5);
+      line-height: 1.6;
+    }
+    .deck-card__arrow {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      font-size: 1.2rem;
+      color: rgba(0,212,255,0.4);
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    .deck-card:hover .deck-card__arrow {
+      color: #00d4ff;
+      transform: translate(4px, -4px);
+    }
+
+    .deck-card--coming {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+    .deck-card--coming::after {
+      content: 'PRÓXIMAMENTE';
+      position: absolute;
+      top: 1rem; right: 1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.15em;
+      color: rgba(221,230,240,0.4);
+      background: rgba(221,230,240,0.06);
+      border: 1px solid rgba(221,230,240,0.1);
+      border-radius: 4px;
+      padding: 0.2rem 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="landing-grid"></div>
+  <div class="landing-glow"></div>
+
+  <div class="landing__inner">
+    <div class="landing__logo">ONE SPORTS · <span>PITCH DECKS</span></div>
+    <h1 class="landing__title">Propuestas<br><em>estratégicas</em></h1>
+    <p class="landing__sub">Selecciona una presentación</p>
+
+    <div class="deck-grid">
+      <a href="brands/rugby/index.html" class="deck-card">
+        <div class="deck-card__tag">Nueva división</div>
+        <div class="deck-card__icon">🏉</div>
+        <div class="deck-card__title">One Sports Rugby</div>
+        <p class="deck-card__desc">
+          Becas universitarias de rugby en EE.UU. La oportunidad que nadie ha visto todavía.
+        </p>
+        <span class="deck-card__arrow">↗</span>
+      </a>
+
+      <div class="deck-card deck-card--coming">
+        <div class="deck-card__tag">División principal</div>
+        <div class="deck-card__icon">⚽</div>
+        <div class="deck-card__title">One Sports Fútbol</div>
+        <p class="deck-card__desc">
+          Presentación principal del modelo de becas deportivas en fútbol.
+        </p>
+      </div>
+
+      <div class="deck-card deck-card--coming">
+        <div class="deck-card__tag">Academia</div>
+        <div class="deck-card__icon">🎯</div>
+        <div class="deck-card__title">One Sports Academia</div>
+        <p class="deck-card__desc">
+          Modelo de academia deportiva y compatibilización con estudios.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script>
+    gsap.from('.landing__logo', { opacity: 0, y: -20, duration: 0.6, delay: 0.2 });
+    gsap.from('.landing__title', { opacity: 0, y: 40, duration: 0.9, ease: 'power3.out', delay: 0.3 });
+    gsap.from('.landing__sub', { opacity: 0, duration: 0.6, delay: 0.7 });
+    gsap.from('.deck-card', {
+      opacity: 0, y: 40, duration: 0.7, ease: 'power3.out',
+      stagger: 0.12, delay: 0.8
+    });
+  </script>
+</body>
+</html>

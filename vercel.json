@@ -1,0 +1,21 @@
+{
+  "rewrites": [
+    { "source": "/brands/rugby", "destination": "/brands/rugby/index.html" },
+    { "source": "/brands/futbol", "destination": "/brands/futbol/index.html" },
+    { "source": "/brands/academia", "destination": "/brands/academia/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
+    {
+      "source": "/shared/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
+  ]
+}
